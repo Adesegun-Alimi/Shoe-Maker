@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shoemaker — Crafted Footwear</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">Shoemaker</a>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        🌗
+      </button>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation">
+        <span class="hamburger"></span>
+      </button>
+
+      <nav id="primaryNav" class="nav">
+        <ul class="nav-list">
+          <li><a href="#collection">Collection</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="cta" href="#shop">Shop</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Hero: Featured shoes">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Handcrafted shoes. <span class="accent">Every step intentional.</span></h1>
+          <p>Comfort-first design, timeless materials. Made with patience, built for movement.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#collection">See Collection</a>
+            <a class="btn btn-ghost" href="#about">Our Story</a>
+          </div>
+        </div>
+
+        <div class="hero-shot" aria-hidden="true">
+          <!-- simple placeholder shoe card with subtle float animation -->
+          <figure class="shoe-card">
+            <img src="img 1.jpg" alt="Pair of handcrafted shoes" />
+            <figcaption>
+              <strong>Classic Runner</strong>
+              <span>From ₦25,000</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="collection" class="collection container" aria-label="Collection">
+      <h2 class="section-title">Featured Collection</h2>
+
+      <div class="grid">
+        <!-- Product card (repeat as needed) -->
+        <article class="product-card" tabindex="0">
+          <div class="media">
+            <img src="img 2.jpg" alt="Derby shoes" />
+          </div>
+          <div class="meta">
+            <h3>Derby Classic</h3>
+            <p class="price">₦30,000</p>
+            <button class="btn btn-sm add-cart">Add to cart</button>
+          </div>
+        </article>
+
+        <article class="product-card" tabindex="0">
+          <div class="media">
+            <img src="img 3.jpg" alt="Leather loafers" />
+          </div>
+          <div class="meta">
+            <h3>Leather Loafers</h3>
+            <p class="price">₦28,000</p>
+            <button class="btn btn-sm add-cart">Add to cart</button>
+          </div>
+        </article>
+
+        <article class="product-card" tabindex="0">
+          <div class="media">
+            <img src="img 4.jpg" alt="Rugged boots" />
+          </div>
+          <div class="meta">
+            <h3>Rugged Boot</h3>
+            <p class="price">₦45,000</p>
+            <button class="btn btn-sm add-cart">Add to cart</button>
+          </div>
+        </article>
+
+        <article class="product-card" tabindex="0">
+          <div class="media">
+            <img src="img 5.jpg" alt="Minimal sneaker" />
+          </div>
+          <div class="meta">
+            <h3>Minimal Sneaker</h3>
+            <p class="price">₦22,000</p>
+            <button class="btn btn-sm add-cart">Add to cart</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="about container">
+      <div class="about-inner">
+        <div>
+          <h2 class="section-title">Built with craft</h2>
+          <p>We combine traditional handwork with modern ergonomic design. Each pair is shaped to last and feel good, right out of the box.</p>
+          <a class="btn" href="#contact">Work with us</a>
+        </div>
+        <div class="about-image" aria-hidden="true">
+          <img src="img 6.jpg" alt="Shoemaker workshop" />
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact container">
+      <h2 class="section-title">Get in touch</h2>
+      <form class="contact-form" id="contactForm" novalidate>
+        <label>
+          <span class="sr-only">Name</span>
+          <input type="text" name="name" placeholder="Your name" required />
+        </label>
+        <label>
+          <span class="sr-only">Email</span>
+          <input type="email" name="email" placeholder="Email" required />
+        </label>
+        <label>
+          <textarea name="message" rows="4" placeholder="Tell us what you need" required></textarea>
+        </label>
+        <button class="btn" type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Shoemaker • Made with intention</p>
+      <p class="small">Follow us — <a href="#">Instagram</a> · <a href="#">Twitter</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
